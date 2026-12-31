@@ -1,0 +1,5 @@
+# Product properties for Infinix X6851
+# Threaded RenderEngine avoids stock non-threaded skiagl snapshot crashes on A16.
+debug.renderengine.backend=skiaglthreaded
+# Stock product property load order (ODM overrides vendor).
+ro.product.property_source_order=odm,vendor,product,system
