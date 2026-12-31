@@ -7,6 +7,10 @@
 # Usage: ./extract-files.py <dump-dir>   (dump-dir has vendor/ and odm/)
 #
 
+from extract_utils.fixups_lib import (
+    lib_fixups,
+    lib_fixups_user_type,
+)
 from extract_utils.main import (
     ExtractUtils,
     ExtractUtilsModule,
@@ -18,7 +22,9 @@ namespace_imports = [
 
 # Android 16 blob fixups (shims/NDK versions) to be added during bring-up.
 blob_fixups = {}
-lib_fixups = {}
+lib_fixups: lib_fixups_user_type = {
+    **lib_fixups,
+}
 
 module = ExtractUtilsModule(
     'X6851',
