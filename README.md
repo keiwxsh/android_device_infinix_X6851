@@ -45,7 +45,7 @@ Belum ada yang diverifikasi di hardware (build pertama belum dibuat).
 | Device tree | `device/infinix/X6851` (repo ini) |
 | Vendor blobs | `vendor/infinix/X6851` (`keiwxsh/android_vendor_infinix_X6851`) |
 | Kernel source | `kernel/infinix/X6851` (`keiwxsh/kernel-x6851`, branch `staging`) |
-| Kernel prebuilt DTB/DTBO/modul | `device/infinix/X6851-kernel` (`keiwxsh/android_device_infinix_X6851-kernel`) |
+| Kernel prebuilt DTB/DTBO/modul | `device/infinix/X6851-kernel` (`keiwxsh/device_infinix_X6851`) |
 | Dump stock | `keiwxsh/x6851-stock-dump` |
 
 ## Catatan teknis
@@ -68,7 +68,7 @@ Siapkan source LineageOS 23.0, lalu clone repo ke path yang sesuai:
 git clone -b main https://github.com/keiwxsh/android_device_infinix_X6851 device/infinix/X6851
 git clone -b main https://github.com/keiwxsh/android_vendor_infinix_X6851 vendor/infinix/X6851
 git clone -b staging https://github.com/keiwxsh/kernel-x6851 kernel/infinix/X6851
-git clone -b main https://github.com/keiwxsh/android_device_infinix_X6851-kernel device/infinix/X6851-kernel
+git clone -b main https://github.com/keiwxsh/device_infinix_X6851 device/infinix/X6851-kernel
 
 source build/envsetup.sh
 lunch lineage_X6851-bp2a-userdebug

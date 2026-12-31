@@ -46,7 +46,8 @@ TARGET_KERNEL_VERSION := 6.12
 TARGET_KERNEL_ADDITIONAL_FLAGS := KBUILD_GENDWARFKSYMS_STABLE=1
 BOARD_KERNEL_IMAGE_NAME := Image
 
-# Prebuilt stock DTB / DTBO / vendor modules (device/infinix/X6851-kernel).
+# Prebuilt stock DTB / DTBO / vendor modules (keiwxsh/device_infinix_X6851,
+# cloned to device/infinix/X6851-kernel).
 KERNEL_PATH := $(DEVICE_PATH)-kernel
 BOARD_PREBUILT_DTBIMAGE_DIR := $(KERNEL_PATH)/dtb
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
