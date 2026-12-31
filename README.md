@@ -47,6 +47,7 @@ Belum ada yang diverifikasi di hardware (build pertama belum dibuat).
 | Kernel source | `kernel/infinix/X6851` (`keiwxsh/kernel-x6851`, branch `staging`) |
 | Kernel prebuilt DTB/DTBO/modul | `device/infinix/X6851-kernel` (`keiwxsh/device_infinix_X6851`) |
 | Dump stock | `keiwxsh/x6851-stock-dump` |
+| Rescue toolkit (BROM V6 / unbrick) | `keiwxsh/x6851-rescue` |
 
 ## Catatan teknis
 
